@@ -1,0 +1,6 @@
+server_name,instance_id,cpu,status,region
+web-server-01,i-001,45,running,us-east-1
+database-server-01,i-002,92,running,us-east-1
+app-server-01,i-003,75,running,us-west-2
+backup-server-01,i-004,20,stopped,us-east-1
+monitoring-server-01,i-005,35,running,us-east-1

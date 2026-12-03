@@ -1,0 +1,38 @@
+
+[
+    {
+        "server_name": "web-server-01",
+        "instance_id": "i-001",
+        "cpu": 45,
+        "status": "running",
+        "region": "us-east-1"
+    },
+    {
+        "server_name": "database-server-01",
+        "instance_id": "i-002",
+        "cpu": 92,
+        "status": "running",
+        "region": "us-east-1"
+    },
+    {
+        "server_name": "app-server-01",
+        "instance_id": "i-003",
+        "cpu": 75,
+        "status": "running",
+        "region": "us-west-2"
+    },
+    {
+        "server_name": "backup-server-01",
+        "instance_id": "i-004",
+        "cpu": 20,
+        "status": "stopped",
+        "region": "us-east-1"
+    } ,
+    {
+        "server_name": "monitoring-server-01",
+        "instance_id": "i-005",
+        "cpu": 35,
+        "status": "running",
+        "region": "us-east-1"
+    }
+]
