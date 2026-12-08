@@ -1,0 +1,12 @@
+application:
+  name: ecommerce-api
+  environment: production
+  replicas: 5
+
+container:
+  image: ecommerce-api:v1
+  port: 8080
+
+resources:
+  cpu: "500m"
+  memory: "512Mi"
