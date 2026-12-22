@@ -13,4 +13,4 @@ venv/
 *.key
 
 # IDE
-.vscode/
+.vscode/week4_aws_inventory_report.json
